@@ -1,0 +1,15 @@
+/dist/
+/node_modules/
+/test-results/
+/playwright-report/
+/.playwright-mcp/
+/ossutil_output/
+*.log
+.DS_Store
+Thumbs.db
+/.env
+/.env.*
+!/.env.example
+!/.env.worker
+/.dev.vars
+/.dev.vars.*

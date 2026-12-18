@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="1286" viewBox="0 0 1000 1674.757" preserveAspectRatio="none">
+  <g fill="#fff" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif">
+    <svg x="410" y="440" width="180" height="219.27" viewBox="5.9 1.9 16.5 20.1">
+      <path d="M19.665 12.587c.03 3.026 2.655 4.033 2.684 4.045-.022.071-.42 1.438-1.387 2.85-.837 1.22-1.706 2.437-3.073 2.462-1.344.025-1.776-.797-3.313-.797-1.536 0-2.016.772-3.289.822-1.32.05-2.325-1.319-3.169-2.533-1.725-2.487-3.044-7.029-1.274-10.093.88-1.522 2.452-2.486 4.158-2.511 1.297-.024 2.521.872 3.313.872.791 0 2.276-1.078 3.837-.92.653.027 2.487.264 3.665 1.984-.094.058-2.188 1.277-2.165 3.819zM17.14 5.149c.7-.846 1.17-2.024 1.041-3.197-1.009.041-2.229.672-2.951 1.518-.648.749-1.215 1.95-1.062 3.099 1.125.087 2.272-.572 2.972-1.42z"/>
+    </svg>
+    <text x="500" y="808" font-size="120" font-weight="700" letter-spacing="-6">iPod</text>
+    <rect x="435" y="1248" width="130" height="71" rx="12" fill="none" stroke="#fff" stroke-width="3.6"/>
+    <text x="500" y="1296" font-size="36.5" font-weight="700">160GB</text>
+    <g font-size="17.2" opacity=".9">
+      <text x="500" y="1359">Designed by Apple in California Assembled in China Model No.: A1238</text>
+      <text x="500" y="1380">EMC No. 2173 Rated 5–30V ⎓ 1A Max. Serial No.: •••••••••••</text>
+    </g>
+    <svg x="275" y="1399" width="450" height="75" viewBox="0 0 144 24" opacity=".9">
+      <g fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M3 21V5h9v3H6v4h4v3H6v6zM31 7a9 9 0 1 0 0 12l-2-2a6 6 0 1 1 0-8zm-3 4a3 3 0 1 0 0 4"/>
+        <path d="M42 22h10m-9-4h7l1.5-12h-10zm-3-13h13m-9-2h5M39 3l15 17m0-17L39 20"/>
+        <path stroke-width="2" d="M74 5a8 8 0 1 0 0 14m16-14a8 8 0 1 0 0 14m-8-7h7"/>
+        <rect x="97" y="4" width="23" height="16" rx="2"/>
+        <path d="m100 9 2 6 2-6m5 .5a2.3 2.8 0 1 0 0 5m5-5a2.3 2.8 0 1 0 0 5m3-5.5v6"/>
+        <path d="M140 8a8 8 0 1 0 .4 7m-13-4 4 4 6-8" stroke-width="1.7"/>
+      </g>
+    </svg>
+  </g>
+</svg>
